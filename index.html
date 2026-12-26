@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>अंजली व अविनाश • शुभ विवाह</title>
+  <meta name="description" content="रविवार, ३१ जानेवारी २०२७ • दुपारी १२:३५ वा. • स्वस्तिक लॉन, मंगरुळनाथ">
+  <meta name="theme-color" content="#8FA38A">
+
+  <!--
+    WhatsApp preview: WhatsApp needs full https:// addresses and does not run JavaScript.
+    After hosting, replace https://YOUR-SITE-URL (3 places below) with the real site address.
+  -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="mr_IN">
+  <meta property="og:site_name" content="अंजली व अविनाश • शुभ विवाह">
+  <meta property="og:title" content="अंजली व अविनाश • शुभ विवाह निमंत्रण">
+  <meta property="og:description" content="रविवार, ३१ जानेवारी २०२७ • दुपारी १२:३५ वा. • स्वस्तिक लॉन, मंगरुळनाथ. सर्वांनी यावेत हे आग्रहाचे आमंत्रण">
+  <meta property="og:url" content="https://YOUR-SITE-URL/">
+  <meta property="og:image" content="https://YOUR-SITE-URL/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="अंजली व अविनाश">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://YOUR-SITE-URL/assets/og-image.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%238FA38A' d='M50 92C20 70 3 52 3 31 3 15 15 6 28 6c10 0 18 6 22 15C54 12 62 6 72 6c13 0 25 9 25 25 0 21-17 39-47 61z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@1,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Marathi&family=Yatra+One&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <noscript><p class="noscript">हे निमंत्रण पाहण्यासाठी कृपया ब्राउझरमध्ये JavaScript सुरू करा.</p></noscript>
+
+  <!-- 1. Tap-to-open cover. All text on this page is filled in from CONFIG in script.js -->
+  <div id="cover" class="cover">
+    <svg class="emboss" data-emboss="cover" aria-hidden="true"></svg>
+    <button id="openBtn" class="seal" type="button">
+      <svg class="seal-shape" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+      <span class="seal-text">
+        <span class="seal-mono" data-text="monogram"></span>
+        <span class="cue cue-tap" id="cueTap" aria-hidden="true">👆</span>
+      </span>
+    </button>
+  </div>
+  <div id="curtains" class="curtains" aria-hidden="true"><i class="curtain left"></i><i class="curtain right"></i></div>
+
+  <main id="main" inert>
+    <section class="hero" id="hero">
+      <svg class="emboss" data-emboss="hero" aria-hidden="true"></svg>
+      <div class="hero-arch">
+        <p class="hero-mono" data-text="monogram"></p>
+        <h1 class="hero-names" data-text="ui.coupleNames"></h1>
+        <div class="divider"></div>
+        <p class="hero-event" data-text="ui.eventTitle"></p>
+      </div>
+      <a class="scroll-cue" href="#mangal"><span data-text="ui.scrollCue"></span><i aria-hidden="true"></i></a>
+    </section>
+
+    <!-- 2. Mangal vachan and main invitation -->
+    <section class="mangal" id="mangal">
+      <a class="credit-top" id="creditTop" target="_blank" rel="noopener" data-text="designerCredit.label"></a>
+      <div class="garland" id="garland" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="invocations" id="invocations"></div>
+        <div class="divider"></div>
+        <p class="salutation" data-text="headerSalutation"></p>
+        <p class="blessing" data-text="blessingMessage"></p>
+        <div class="couple" id="couple"></div>
+        <div class="muhurt reveal"><p data-text="muhurtText"></p></div>
+        <div class="venue reveal">
+          <p class="eyebrow" data-text="ui.venueLabel"></p>
+          <h2 data-text="venue.title"></h2>
+          <p class="venue-address" data-text="venue.address"></p>
+          <p class="venue-note" data-text="venue.note"></p>
+          <a class="btn" id="mapBtn" target="_blank" rel="noopener" data-text="ui.mapButton"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Scratch card -->
+    <section class="scratch tint" id="scratch">
+      <div class="wrap">
+        <h2 class="title" data-text="ui.scratchTitle"></h2>
+        <div class="divider"></div>
+        <div class="heart" id="heart">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path class="heart-base"/><path class="heart-line" transform="translate(4 3.8) scale(.92)"/></svg>
+          <div class="heart-text" id="heartText" aria-hidden="true">
+            <span data-text="ui.revealDay"></span>
+            <strong data-text="ui.revealDate"></strong>
+            <span data-text="ui.revealTime"></span>
+          </div>
+          <canvas id="scratchCanvas" role="button" tabindex="0"></canvas>
+          <span class="cue cue-scratch" id="cueScratch" aria-hidden="true">👆</span>
+        </div>
+        <p class="scratch-status" id="scratchStatus" aria-live="polite"></p>
+        <button class="btn" id="icsBtn" type="button" data-text="ui.calendarButton"></button>
+      </div>
+    </section>
+
+    <!-- 4. Countdown -->
+    <section class="countdown dark" id="countdown">
+      <svg class="emboss" data-emboss="dark" aria-hidden="true"></svg>
+      <div class="wrap">
+        <h2 class="title" data-text="ui.countdownTitle"></h2>
+        <div class="divider"></div>
+        <div class="timer" id="timer" role="timer"></div>
+        <p class="timer-done" id="timerDone" hidden data-text="ui.countdownDone"></p>
+      </div>
+    </section>
+
+    <!-- 5. Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <h2 class="title" data-text="ui.galleryTitle"></h2>
+        <div class="divider"></div>
+        <div class="gallery-stage">
+          <button class="arrow prev" id="prevBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="arch-frame"><div class="track" id="track" tabindex="0"></div></div>
+          <button class="arrow next" id="nextBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="dots" id="dots"></div>
+        <div class="cue cue-swipe" id="cueSwipe" role="img"><span>👈</span><span>👉</span></div>
+      </div>
+    </section>
+
+    <!-- 6. Family -->
+    <section class="family tint" id="family">
+      <div class="wrap wide">
+        <h2 class="title" data-text="ui.krupabhilashiTitle"></h2>
+        <div class="divider"></div>
+        <div class="pairs reveal" id="krupabhilashi"></div>
+        <h2 class="title" data-text="ui.vinitTitle"></h2>
+        <div class="divider"></div>
+        <div class="pairs reveal" id="vinit"></div>
+        <div class="kids" id="kids"></div>
+        <h2 class="title" data-text="ui.swagatosukTitle"></h2>
+        <div class="divider"></div>
+        <div class="pairs reveal" id="swagatosuk"></div>
+      </div>
+    </section>
+
+    <!-- 7. RSVP -->
+    <section class="rsvp" id="rsvp">
+      <div class="wrap">
+        <h2 class="title" data-text="ui.rsvpTitle"></h2>
+        <div class="divider"></div>
+        <form id="rsvpForm" class="card-form">
+          <label for="fName" data-text="ui.fieldName"></label>
+          <input id="fName" name="name" type="text" autocomplete="name" maxlength="80" required>
+          <label for="fPhone" data-text="ui.fieldPhone"></label>
+          <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16">
+          <fieldset>
+            <legend data-text="ui.fieldAttendance"></legend>
+            <div class="choices" id="choices"></div>
+          </fieldset>
+          <div id="guestsRow">
+            <label for="fGuests" data-text="ui.fieldGuests"></label>
+            <div class="stepper">
+              <button type="button" data-step="-1">−</button>
+              <output id="fGuests">१</output>
+              <button type="button" data-step="1">+</button>
+            </div>
+          </div>
+          <label for="fMessage" data-text="ui.fieldMessage"></label>
+          <textarea id="fMessage" name="message" rows="3" maxlength="500"></textarea>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="btn" type="submit" id="rsvpSubmit" data-text="ui.submitButton"></button>
+        </form>
+        <div class="card-form form-done" id="rsvpDone" tabindex="-1" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Thank you -->
+  <footer class="thanks dark" id="thanks" inert>
+    <svg class="emboss" data-emboss="dark" aria-hidden="true"></svg>
+    <div class="wrap">
+      <p class="thanks-mono" data-text="monogram"></p>
+      <h2 class="thanks-line" id="thanksLine"></h2>
+      <div class="divider"></div>
+      <p class="thanks-note" data-text="ui.thanksNote"></p>
+      <div class="actions">
+        <button class="btn light" id="blessBtn" type="button" data-text="ui.blessButton"></button>
+        <button class="btn outline" id="shareBtn" type="button" data-text="ui.shareButton"></button>
+      </div>
+      <p class="bless-status" id="blessStatus" aria-live="polite"></p>
+    </div>
+    <div class="credit-bottom">
+      <span data-text="designerCredit.label"></span>
+      <a id="creditWhatsapp" target="_blank" rel="noopener" data-text="ui.creditWhatsapp"></a>
+      <a id="creditCall" data-text="ui.creditCall"></a>
+    </div>
+  </footer>
+
+  <button id="musicBtn" class="music" type="button" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg>
+  </button>
+  <audio id="song" loop preload="auto"></audio>
+  <div id="sky" class="sky" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
